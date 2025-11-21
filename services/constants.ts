@@ -4,22 +4,14 @@
 
 // CAMBIAR ESTOS VALORES CON TUS DATOS REALES
 export const CONFIG = {
-  // URL del servidor signaling (Railway)
-  SERVER_URL: 'esp32-signaling-server-production.up.railway.app',
+  // CAMBIAR: Tu URL de Railway
+  SERVER_URL: 'http://tu-proyecto.up.railway.app',  // ← Sin HTTPS
   
-  // Token de autenticación de la app
-  AUTH_TOKEN: 'c6e3d8b9f4a7c2e5',
-  
-  // ID de este dispositivo (puedes cambiarlo)
+  AUTH_TOKEN: 'app_def456uvw',
   DEVICE_ID: 'APP_USER_001',
-  
-  // Tipo de dispositivo
   DEVICE_TYPE: 'mobile-app',
-  
-  // ID del ESP32-CAM objetivo (cambiar según tu ESP32)
   DEFAULT_TARGET_ESP32: 'ESP32_CAM_001',
 };
-
 // Configuración de Socket.IO
 export const SOCKET_CONFIG = {
   transports: ['websocket', 'polling'],
