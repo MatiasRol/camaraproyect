@@ -5,7 +5,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import SocketService from '../services/SocketService';
-import StorageService from '../services/StorageService';
+import StorageService from '../services/StorageServices';
 import { CONNECTION_STATUS } from '../services/constants';
 
 export default function useSocket() {
